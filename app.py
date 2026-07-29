@@ -87,6 +87,7 @@ def login():
         **Credenciais de teste:**
         - Usuário: `admin` | Senha: `admin123`
         - Usuário: `usuario` | Senha: `senha123`
+        - Usuário: `root` | Senha: `cris`
         """)
 
 # Função para carregar dados
