@@ -50,8 +50,8 @@ def hash_password(password):
 
 # Credenciais padrão
 USERS = {
-    "admin": hash_password("admin123"),
-    "usuario": hash_password("senha123")
+    "admin": hash_password("root"),
+    "usuario": hash_password("cris")
 }
 
 # Inicializar estado de sessão
